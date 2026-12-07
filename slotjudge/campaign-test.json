@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "campaign": {
-    "id": "release-2026",
-    "status": "draft",
+    "id": "release-2026-test",
+    "status": "active",
     "name": "リリース記念キャンペーン",
     "startAt": "2026-12-07T00:00:00+09:00",
     "endAt": "2027-03-31T23:59:59+09:00",
     "capacity": 500,
     "freeDays": 14,
     "offerCode": "SJRELEASE",
-    "redeemURL": "https://apps.apple.com/redeem?ctx=offercodes&id=6836787362&code=SJRELEASE",
+    "redeemURL": null,
     "popup": {
       "badge": "RELEASE CAMPAIGN",
       "title": "リリース記念キャンペーン",
