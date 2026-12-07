@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "campaign": {
+    "id": "release-2026",
+    "status": "draft",
+    "name": "リリース記念キャンペーン",
+    "startAt": "2026-12-07T00:00:00+09:00",
+    "endAt": "2027-03-31T23:59:59+09:00",
+    "capacity": 500,
+    "freeDays": 14,
+    "offerCode": "SJRELEASE",
+    "redeemURL": "https://apps.apple.com/redeem?ctx=offercodes&id=6836787362&code=SJRELEASE",
+    "popup": {
+      "badge": "RELEASE CAMPAIGN",
+      "title": "リリース記念キャンペーン",
+      "limitText": "先着500名様限定",
+      "headline": "PRO 2週間無料",
+      "message": "もっと多くの方にSlotJudgeを使っていただきたいという思いから、PRO無料体験をご用意しました。",
+      "bullets": [
+        "すべてのPRO機能が利用可能",
+        "広告非表示",
+        "自動課金なし・解約不要"
+      ],
+      "trialButton": "2週間無料で体験する",
+      "supportTitle": "SlotJudgeの応援をお願いします！",
+      "supportMessage": "1,000ダウンロード突破時にもキャンペーン開催予定！\nSNSで紹介していただけると嬉しいです。",
+      "shareButton": "Xでシェアする",
+      "shareNote": "※SNS投稿は無料体験の条件ではありません。",
+      "laterButton": "あとで",
+      "endedMessage": "リリース記念キャンペーンは終了しました。ご参加ありがとうございました。次回のキャンペーンもお楽しみに。",
+      "proActiveMessage": "PROをご利用中です。SNSでの紹介も、ぜひよろしくお願いします。"
+    },
+    "banner": {
+      "title": "リリース記念キャンペーン",
+      "message": "PRO機能を2週間無料で体験できます。",
+      "endedTitle": "リリース記念キャンペーンは終了しました",
+      "endedMessage": "ご参加ありがとうございました。"
+    },
+    "shareText": "スロットカウンターアプリ「SlotJudge」がリリース記念キャンペーン開催中！\n\n先着500名限定でPRO機能が2週間無料！\n自動課金なし・解約不要。\n\n1,000ダウンロード突破時にもキャンペーン開催予定！\n\nhttps://apps.apple.com/jp/app/id6836787362\n\n#カバネリ #スロット #設定判別"
+  }
+}
