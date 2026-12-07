@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
   "campaign": {
-    "id": "release-2026-test",
-    "status": "active",
-    "name": "【検証用】リリース記念キャンペーン",
+    "id": "release-2026",
+    "status": "draft",
+    "name": "リリース記念キャンペーン",
     "startAt": "2026-12-07T00:00:00+09:00",
     "endAt": "2027-03-31T23:59:59+09:00",
     "capacity": 500,
     "freeDays": 14,
     "offerCode": "SJRELEASE",
-    "redeemURL": null,
+    "redeemURL": "https://apps.apple.com/redeem?ctx=offercodes&id=6836787362&code=SJRELEASE",
     "popup": {
-      "badge": "TEST CAMPAIGN",
-      "title": "【検証用】リリース記念キャンペーン",
+      "badge": "RELEASE CAMPAIGN",
+      "title": "リリース記念キャンペーン",
       "limitText": "先着500名様限定",
       "headline": "PRO 2週間無料",
-      "message": "TestFlight・開発中のアプリだけに表示される検証用の案内です。「コードを入力して引き換える」から、検証用（Sandbox）のコードを入力してください。",
+      "message": "もっと多くの方にSlotJudgeを使っていただきたいという思いから、PRO無料体験をご用意しました。",
       "bullets": [
         "すべてのPRO機能が利用可能",
         "広告非表示",
@@ -31,7 +31,7 @@
       "proActiveMessage": "PROをご利用中です。SNSでの紹介も、ぜひよろしくお願いします。"
     },
     "banner": {
-      "title": "【検証用】リリース記念キャンペーン",
+      "title": "リリース記念キャンペーン",
       "message": "PRO機能を2週間無料で体験できます。",
       "endedTitle": "リリース記念キャンペーンは終了しました",
       "endedMessage": "ご参加ありがとうございました。"
