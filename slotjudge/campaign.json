@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "campaign": {
     "id": "release-2026",
-    "status": "draft",
+    "status": "active",
     "name": "リリース記念キャンペーン",
     "startAt": "2026-12-07T00:00:00+09:00",
     "endAt": "2027-03-31T23:59:59+09:00",
